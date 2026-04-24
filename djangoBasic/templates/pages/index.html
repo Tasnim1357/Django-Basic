@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block title %}--Home{% endblock %}
+{% block content %}
+
+<div class="card text-center">
+    <div class="card-body">
+        <h1>Welcome to the Polls App!</h1>
+        <p class="card-body">Explore the latest poll questions and cast your vote.</p>
+        <a class="btn btn-dark" href="{% url 'polls:index' %}">View Polls</a>
+    </div>
+</div>
+
+{% endblock %}
